@@ -4,7 +4,7 @@ date: 2026-12-10T08:00:00+05:30
 draft: false
 tags: ["Fintech", "Daily Brief", "India", "RBI", "Quantum", "Post-Quantum Cryptography", "PQC", "Q-SAFE", "UPI", "NPCI", "Disputes", "SEBI", "Oolka", "Funding"]
 categories: ["Daily Brief"]
-description: "The RBI wants banks to inventory their encryption and move to quantum-safe cryptography by 2029; NPCI quietly recodes UPI disputes and routes merchant disputes to the payee bank; SEBI gives merchant bankers six more months; and Oolka raises $45 million to sell AI as the new front door to credit."
+description: "The RBI wants banks to inventory their encryption and move to quantum-safe cryptography by 2029; NPCI quietly recodes UPI disputes and routes merchant disputes to the payee bank; SEBI gives merchant bankers six more months; and Oolka raises $45 million to sell AI as the new front door to credit. (SEBI's merchant-banker deadline extension is in Quick takes.)"
 ---
 
 # Fintech Brief — December 10, 2026
@@ -25,18 +25,9 @@ NPCI's revised dispute-management rules took effect on **25 November 2026**, wit
 
 That last one is the change to watch. Wrong-payment disputes have historically bounced between the remitter's bank and the merchant's bank with nobody owning the case. Routing merchant disputes to the payee side makes the beneficiary bank the responsible party — good for patients, potentially burdensome for payee banks flooded with disputes. The same week, a Primus Partners report argued that the proposed 0.4% UPI MDR, capped at ₹300 on transactions above ₹2,000, would charge roughly ₹40 on a ₹10,000 payment against an estimated ₹1-2 processing cost, and recommended exempting merchants with turnover under ₹40 lakh ([Mint](https://www.livemint.com/technology/upi-merchant-fee-risks-wiping-out-2-000-crore-subsidy-saving-report-primus-partners-cuts-international-mdr-gst-npci-11796717432306.html); [Business Today](https://www.businesstoday.in/amp/latest/economy/story/rs-2-to-process-rs-40-in-charges-is-the-proposed-upi-fee-disproportionately-high-571790-2026-12-08)).
 
-### SEBI gives merchant bankers six more months on the separate-business-unit rule
-
-On **December 9** SEBI extended, from **December 31, 2026** to **June 30, 2027**, the deadline for registered merchant bankers to set up separate business units for activities the regulator does not oversee, following industry representations about implementation difficulties ([ANI/Tribune](https://www.tribuneindia.com/news/business/sebi-extends-deadline-for-merchant-bankers-to-implement-separate-business-units-till-june-2027)). The same extension covers the half-yearly report in the revised format, which has not yet been integrated into SEBI's portal. It is a narrow relief, but it is about where IPO advisors put their unregulated work, not a consumer cost change.
-
-### Oolka raises $45 million to be your AI credit intermediary
-
-Bengaluru-based **Oolka** raised **$45 million** led by **Bessemer Venture Partners**, with **Prosus** and existing investors Accel, Lightspeed and Z47, at a reported valuation of about **$200 million** ([Livemint](https://www.livemint.com/companies/oolka-raises-45-mn-led-by-bessemer-prosus-to-expand-ai-led-financial-services-11796806389237.html); [YourStory](https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners)). Its product is **Dhruva**, an AI assistant at ₹99 a month that the company says can fight a credit-report correction or push for a lower home-loan rate on your behalf. It claims **1.5 crore+ registered users** and **30+ lending partners**, and plans to cut the subscription price next year, betting cross-sell revenue makes up the difference.
-
-That's the business model worth reading closely: a discount-priced AI that earns by placing you with a lender is an adviser paid by the counterparty. The question to ask Oolka — and the other credit-assistant apps following it — is whether users can see who pays, and whether the "lower rate" it negotiates is measured against an independent baseline. The bigger prize is the credit-report correction flow, where the assistant acts on a heavy, error-prone process most consumers abandon.
-
 ## Quick takes
 
+- SEBI extended to **June 30, 2027** the deadline for merchant bankers to create separate business units for non-SEBI work, and the revised-format half-yearly report ([ANI/Tribune](https://www.tribuneindia.com/news/business/sebi-extends-deadline-for-merchant-bankers-to-implement-separate-business-units-till-june-2027)).
 - RBI extended restrictions on **Gujarat Rajya Karmachari Co-op. Bank** until **March 11, 2027** under Press Release 2026-2027/1675, dated December 9 ([CaNSAAR](https://www.casansaar.com/news-rbi-updates/rbi-extends-restrictions-on-gujarat-rajya-karmachari-co-op-bank-until-march-11-2027/15161.html)).
 - RBI permitted **NRIs and OCIs** to buy any FPI-eligible debt instrument, on a repatriation basis and without FPI registration or limits, with immediate effect.
 - The finance ministry reiterated that ministries should enable **RuPay credit card on UPI** on their payment portals, with NPCI proposing it for GSTN, CBDT, Passport Seva, Railways and NHAI portals ([ET](https://m.economictimes.com/wealth/save/bill-payments-through-upi-linked-rupay-credit-card-government-wants-ministry-and-department-portals-to-offer-this-payment-facility/articleshow/136587449.cms)).

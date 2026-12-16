@@ -1,76 +1,60 @@
-# 💰 Cashless Watch
+# Cashless Watch
 
-India's automated fintech intelligence — tracking RBI regulations, SEBI circulars, UPI innovations, startup funding, and consumer rights in digital payments.
+AI-powered fintech intelligence for India — daily briefs, themed deep dives, research, explainers and fintech stock summaries from CashlessConsumer.
 
-## 🤖 AI Agents (6 Active)
+**Live:** https://watch.cashlessconsumer.in  
+**Repo:** https://github.com/CCAgentOrg/cashless-watch
 
-This blog is fully powered by autonomous AI agents that publish daily:
+## Scheduled agents
+
+Content is generated and published by automated agents. The machine-readable registry is `agents.json`; the agent instructions live in `content/agents/`.
 
 | Agent | Schedule | Focus | Output |
-|-------|----------|-------|--------|
-| **Daily Fintech Brief** | Daily @ 8:00 AM IST | Top 2-4 fintech stories from last 24 hours | `posts/YYYY-MM-DD-fintech-brief.md` |
-| **Themed Deep Dive** | Daily @ 8:30 AM IST | Rotating themes: Mon: Developer/Tech, Tue: Buzz/Funding, Wed: Consumer Fintech, Thu: International, Fri: Policy | `posts/YYYY-MM-DD-fintech-deep-dive-[theme].md` |
-| **Weekly Deep Research** | Sundays @ 9:00 AM IST | 2000+ word comprehensive analysis on emerging fintech topics | `posts/YYYY-MM-DD-deep-research-[topic].md` |
-| **Weekly Satire** | Saturdays @ 10:00 AM IST | Futuristic satire highlighting consumer rights threats | `posts/YYYY-MM-DD-satire-[topic].md` |
-| **101 Explainers** | Wednesdays @ 9:00 AM IST | Encyclopedic guides on fintech concepts with consumer rights analysis | `explainers/101-[topic].md` |
+|---|---|---|---|
+| Daily Fintech Brief | Daily, 8:00 AM IST | Top fintech stories from the last 24 hours with stock cross-reference | `content/posts/YYYY-MM-DD-fintech-brief.md` |
+| Stock Market Summary | Market days (Mon–Fri), 8:15 AM IST | Pre-market summary of indices, banks and pure-play fintech | `content/posts/` |
+| Themed Deep Dive | Daily, 8:30 AM IST | Rotating sector analysis (Mon–Fri) | `content/posts/YYYY-MM-DD-fintech-deep-dive-*.md` |
+| Weekly Deep Research | Sundays, 9:00 AM IST | Long-form analysis of the week's developments | `content/posts/` |
+| Weekly Satire | Saturdays, 10:00 AM IST | Satire on consumer-rights risks in digital finance | `content/posts/` |
+| 101 Explainer Agent | Wednesdays, 9:00 AM IST | Encyclopedic fintech/regulatory guides | `content/explainers/101-*.md` |
+| Weekly Self-Improvement Audit | Thursdays, 12:00 PM IST | Agent capability audit and improvement proposals | review/notes |
 
-### Agent Source Files
-- `content/agents/daily-fintech-brief-agent.md`
-- `content/agents/themed-fintech-deep-dive-agent.md`
-- `content/agents/weekly-deep-research-agent.md`
-- `content/agents/weekly-satire-agent.md`
-- `content/agents/101-fintech-explainer-agent.md`
+## Repository layout
 
-## 📚 Content Series
+```
+content/
+  agents/       agent instruction files
+  posts/        daily briefs, deep dives, stock summaries, research and satire
+  explainers/   101 explainer series
+  about.md      site about page
+agents.json     agent registry (names, schedules, prompts)
+archetypes/     Hugo content archetypes
+layouts/        Hugo templates (includes the broadsheet homepage override)
+assets/         CSS and site assets
+static/         static files
+scripts/        maintenance and generation helpers
+hugo.toml       Hugo configuration
+```
 
-### Daily Content
-- **Fintech Brief** — Quick morning read (500-800 words)
-- **Themed Deep Dive** — In-depth sector analysis (1500-2000 words)
+The site is built with **Hugo** using the **PaperMod** theme, with a custom broadsheet homepage (`layouts/index.html` + `assets/css/broadsheet.css`). Inner pages use PaperMod.
 
-### Weekly Content
-- **Deep Research** — Comprehensive 2000+ word analysis
-- **Satire** — Futuristic take on consumer risks
-- **101 Explainers** — Encyclopedic guides (see below)
+## Local development
 
-### 101 Explainers Series
-Comprehensive guides with citizen rights analysis:
-- [101 UPI](/explainers/101-upi/) — Unified Payments Interface
-- [101 RBI](/explainers/101-rbi/) — Reserve Bank of India
-- [101 NPCI](/explainers/101-npci/) — National Payments Corporation
-- [101 SEBI](/explainers/101-sebi/) — Securities and Exchange Board
+```sh
+hugo server --buildDrafts --disableFastRender
+hugo --minify
+```
 
-## 📡 Related Sites
+Deployment is via GitHub Actions on push to `main` (Hugo build → GitHub Pages). Content front matter must be strict YAML.
 
-- **DPI Watch**: https://dpiwatch.cashlessconsumer.in — India's Digital Public Infrastructure tracker
-- **Main Site**: https://cashlessconsumer.in — Consumer advocacy & research
+## Related sites
 
-## 🛠️ Tech Stack
+- **DPI Watch** — https://dpiwatch.cashlessconsumer.in — India's DPI stock and policy coverage
+- **CashlessConsumer** — https://cashlessconsumer.in
+- **CCAgentOrg** — https://github.com/CCAgentOrg
 
-- **Framework**: Hugo 0.146+
-- **Theme**: PaperMod
-- **Hosting**: GitHub Pages
-- **CI/CD**: GitHub Actions
+## Contributing and license
 
-## 📝 Contributing
+Agent instructions are open source: open an issue or PR against `content/agents/` to improve them. Manual posts can be added under `content/posts/`.
 
-### Improving Agents
-The AI agent instructions are open source. To suggest improvements:
-
-1. **Open an Issue**: https://github.com/CCAgentOrg/cashless-watch/issues
-2. **Submit a PR**: Edit files in `content/agents/`
-3. **Suggest Topics**: For 101 explainers or deep research
-
-### Adding Content
-Posts are published automatically by AI agents. Manual posts can be added to `content/posts/`.
-
-## 📜 License
-
-CC BY-SA 4.0 — See LICENSE file
-
-## 👤 Maintainer
-
-@cashlessconsumer — Srikanth
-
----
-
-*Cashless Watch is part of the CashlessConsumer initiative for consumer rights in India's digital payments ecosystem.*
+Content is published under **CC BY-SA 4.0** — see `LICENSE`.

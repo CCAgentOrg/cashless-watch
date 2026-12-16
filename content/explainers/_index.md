@@ -33,6 +33,7 @@ Welcome to our comprehensive series explaining India's fintech ecosystem. Whethe
 |-------|-------------|
 | [NBFC 101](/explainers/101-nbfc/) | Non-Banking Financial Companies |
 | [Digital Lending](/explainers/101-lending/) | Online lending platforms |
+| [Digital Lending & Loan Apps 101](/explainers/101-digital-lending/) | RBI's 2025 loan-app rules, KFS, cooling-off, your complaint ladder |
 | [BNPL 101](/explainers/101-bnpl/) | Buy Now Pay Later |
 | [Neobanks](/explainers/101-neobanks/) | Digital-only banks |
 

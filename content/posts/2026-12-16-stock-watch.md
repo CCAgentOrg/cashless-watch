@@ -4,7 +4,7 @@ date: 2026-12-16T08:15:00+05:30
 draft: false
 tags: ["Stocks", "Markets", "Fintech", "India"]
 categories: ["Stock Watch"]
-description: "Pre-market at 08:15 IST: GIFT Nifty ~25,885 is 140 points below the futures close but only ~15 points under cash — a flat-to-lower open after Wall Street erased its 2026 gains; Nifty still trapped under 26,000 with NPCI's §30% UPI cap deadline three weeks away and no guidelines out"
+description: "Pre-market at 08:15 IST: GIFT Nifty ~25,885 is 140 points below the futures close but only ~15 points under cash — a flat-to-lower open after Wall Street erased its 2026 gains; Nifty still trapped under 26,000 with NPCI's 30% UPI cap deadline three weeks away and no guidelines out"
 ---
 
 # Stock Watch — December 16, 2026
